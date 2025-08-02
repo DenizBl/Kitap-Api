@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kitap Listesi</title>
+</head>
+<body>
+    <h1>Kitap Listesi</h1>
+    <ul>
+        {% for kitap in kitaplar %}
+            <li>{{ kitap.isim }} - {{ kitap.yazar }} ({{ kitap.sayfa_sayisi }} sayfa)</li>
+        {% empty %}
+            <li>Henüz kitap eklenmemiş.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

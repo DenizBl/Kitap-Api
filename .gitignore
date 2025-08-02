@@ -1,0 +1,20 @@
+# Sanal ortam klasörleri
+.venv/
+venv/
+
+# IDE klasörleri
+.idea/
+*.iml
+
+# Derlenmiş Python dosyaları
+__pycache__/
+*.py[cod]
+
+# Veritabanı dosyaları (istersen)
+*.sqlite3
+
+# Ortam değişkenleri
+.env
+
+# MacOS için
+.DS_Store
